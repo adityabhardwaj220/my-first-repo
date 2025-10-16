@@ -1,0 +1,4 @@
+*.LOG
+node_modules/
+.env
+*.tmp
